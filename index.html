@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Metro Classless | Modern UI Showcase</title>
+        <link rel="stylesheet" href="metro-classless.css" />
+    </head>
+    <body>
+        <header>
+            <small>design language v2.0</small>
+            <h1>metro classless</h1>
+            <h3>authentic. digital. flat.</h3>
+        </header>
+
+        <hr />
+
+        <section>
+            <h2>01. typography</h2>
+            <p>
+                Metro is defined by its use of <strong>Segoe UI</strong> (or Open Sans). It favors
+                thin weights, lowercase styling, and massive font sizes to create a sense of
+                hierarchy without using shadows.
+            </p>
+
+            <h4>Subheading Example</h4>
+            <p>
+                This is standard body text. It is designed with a wide line-height to ensure
+                readability against the high-contrast background of the Modern UI.
+            </p>
+        </section>
+
+        <section>
+            <h2>02. tiles & containers</h2>
+            <p>
+                In Metro, containers are "Tiles." We use the semantic
+                <code>&lt;fieldset&gt;</code> tag to create these blocks.
+            </p>
+
+            <fieldset>
+                <legend>system status</legend>
+                <p>
+                    Fieldsets act as tiles. They use a solid 2px border and a subtle background fill
+                    to distinguish themselves from the main surface.
+                </p>
+                <button>accept</button>
+                <input type="reset" value="decline" />
+            </fieldset>
+        </section>
+
+        <section>
+            <h2>03. media showcase</h2>
+            <p>
+                Images, videos, and audio players are sharp. No rounded corners. Everything is
+                treated as a "Digital Tile."
+            </p>
+
+            <figure>
+                <img src="https://picsum.photos/1000/400" alt="Architecture" />
+                <figcaption>figure caption: cityscape_panorama.jpg</figcaption>
+            </figure>
+
+            <h4>video playback</h4>
+            <video controls poster="https://picsum.photos/1000/400?grayscale">
+                <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4" />
+                Your browser does not support the video tag.
+            </video>
+
+            <h4>system audio</h4>
+            <audio controls>
+                <source src="https://www.w3schools.com/html/horse.mp3" type="audio/mpeg" />
+                Your browser does not support the audio element.
+            </audio>
+        </section>
+
+        <section>
+            <h2>04. interactive</h2>
+            <blockquote>
+                "Design is not just what it looks like and feels like. Design is how it works."
+            </blockquote>
+
+            <p>
+                Buttons are solid blocks of color that flip to a "High Contrast" mode (Dark/White)
+                when hovered.
+            </p>
+
+            <button>Primary Action</button>
+            <button>Secondary Action</button>
+
+            <p>Progress Indicators are flat bars:</p>
+            <progress value="65" max="100"></progress>
+        </section>
+
+        <section>
+            <h2>05. data & forms</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Feature</th>
+                        <th>Status</th>
+                        <th>Version</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Classless Structure</td>
+                        <td>Verified</td>
+                        <td>1.0</td>
+                    </tr>
+                    <tr>
+                        <td>Zero Radius</td>
+                        <td>Strict</td>
+                        <td>1.0</td>
+                    </tr>
+                    <tr>
+                        <td>High Contrast</td>
+                        <td>Enabled</td>
+                        <td>1.0</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <fieldset>
+                <legend>user login</legend>
+                <label>username</label>
+                <input type="text" placeholder="e.g. win_user_8" />
+
+                <label>security key</label>
+                <input type="password" placeholder="••••••••" />
+
+                <p>
+                    <input type="checkbox" id="rem" />
+                    <label for="rem">Stay signed in</label>
+                </p>
+
+                <button>sign in</button>
+            </fieldset>
+        </section>
+
+        <footer>
+            <hr />
+            <p style="text-align: right">
+                <small>© 2026 Metro Classless. Built for the modern web.</small>
+            </p>
+        </footer>
+    </body>
+</html>

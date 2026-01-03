@@ -1,0 +1,314 @@
+/************************************************************/
+/* Metro-Classless.css                                      */
+/* Strictly Classless | Zero-Radius | WP8 & Win8 Aesthetic  */
+/************************************************************/
+
+/* 1. CORE IMPORTS */
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&display=swap");
+
+:root {
+    /* --- METRO LIGHT PALETTE --- */
+    --metro-accent: #0078d7; /* Windows Blue */
+    --metro-bg: #ffffff;
+    --metro-fg: #000000;
+    --metro-secondary: #7a7a7a;
+    --metro-tile-bg: #eff4f9; /* Light Tile Surface */
+    --metro-border: #000000;
+    --metro-selection: #0078d7;
+
+    /* TOKENS */
+    --font-family: "Segoe UI", "Open Sans", -apple-system, sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        /* --- METRO DARK PALETTE (High Contrast) --- */
+        --metro-bg: #000000; /* Pure Black for OLED */
+        --metro-fg: #ffffff;
+        --metro-tile-bg: #1d1d1d; /* Dark Tile Surface */
+        --metro-border: #ffffff;
+        --metro-accent: #00a4ef; /* Brighter blue for dark mode */
+    }
+}
+
+/* 2. BASE RESET & LAYOUT */
+html {
+    background-color: var(--metro-bg);
+    color: var(--metro-fg);
+    font-family: var(--font-family);
+    line-height: 1.4;
+    -webkit-font-smoothing: antialiased;
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0 auto;
+    padding: 4rem 2rem;
+    max-width: 1100px; /* Expansive Metro layout */
+}
+
+/* 3. TYPOGRAPHY (THE SIGNATURE LOOK) */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-weight: 300;
+    margin: 0 0 1rem 0;
+    line-height: 1;
+}
+
+h1 {
+    font-size: 5.5rem;
+    letter-spacing: -3px;
+    margin-bottom: 2rem;
+}
+h2 {
+    font-size: 3.5rem;
+    letter-spacing: -1.5px;
+}
+h3 {
+    font-size: 2.2rem;
+    font-weight: 400;
+}
+h4 {
+    font-size: 1.8rem;
+    text-transform: uppercase;
+    font-weight: 600;
+}
+
+p,
+li,
+dd {
+    font-size: 1.15rem;
+    margin-bottom: 1.2rem;
+    max-width: 75ch;
+}
+
+small {
+    font-size: 0.85rem;
+    color: var(--metro-secondary);
+}
+
+a {
+    color: var(--metro-accent);
+    text-decoration: none;
+    transition: opacity 0.1s;
+}
+a:hover {
+    opacity: 0.7;
+    text-decoration: underline;
+}
+
+/* 4. MEDIA (SHARP EDGES) */
+img,
+video {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 2rem 0;
+    border: none;
+    outline: 4px solid var(--metro-tile-bg);
+    border-radius: 0 !important;
+}
+
+video {
+    background: #000;
+}
+
+audio {
+    width: 100%;
+    height: 45px;
+    background-color: var(--metro-tile-bg);
+    margin: 1.5rem 0;
+    border-radius: 0 !important;
+}
+
+/* Force Webkit audio players to drop rounded bubbles */
+audio::-webkit-media-controls-enclosure {
+    border-radius: 0 !important;
+    background-color: var(--metro-tile-bg);
+}
+
+figure {
+    margin: 2rem 0;
+    padding: 0;
+    background-color: var(--metro-accent);
+    color: #ffffff;
+    border-radius: 0;
+}
+
+figcaption {
+    padding: 1rem;
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-transform: lowercase;
+}
+
+/* 5. INTERACTIVE COMPONENTS (BUTTONS) */
+button,
+input[type="submit"],
+input[type="button"] {
+    all: unset;
+    box-sizing: border-box;
+    display: inline-block;
+    background-color: var(--metro-accent);
+    color: #ffffff;
+    padding: 12px 32px;
+    font-weight: 600;
+    font-size: 1rem;
+    cursor: pointer;
+    border: 2px solid transparent;
+    margin-right: 0.5rem;
+    margin-bottom: 0.5rem;
+    transition: background 0.1s;
+    border-radius: 0;
+}
+
+button:hover {
+    background-color: #333333;
+    outline: 2px solid var(--metro-fg);
+}
+
+button:active {
+    background-color: var(--metro-fg);
+    color: var(--metro-bg);
+}
+
+input[type="reset"] {
+    background-color: transparent;
+    border: 2px solid var(--metro-border);
+    color: var(--metro-fg);
+    border-radius: 0;
+}
+
+/* 6. FORMS & INPUTS */
+input:not([type="button"]):not([type="submit"]):not([type="reset"]):not([type="checkbox"]),
+textarea,
+select {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 12px;
+    background: var(--metro-bg);
+    border: 2px solid var(--metro-secondary);
+    color: var(--metro-fg);
+    font-family: inherit;
+    font-size: 1.1rem;
+    margin: 1rem 0;
+    border-radius: 0 !important;
+}
+
+input:focus,
+textarea:focus {
+    outline: none;
+    border-color: var(--metro-fg);
+}
+
+input[type="checkbox"],
+input[type="radio"] {
+    accent-color: var(--metro-accent);
+    transform: scale(1.4);
+    margin-right: 10px;
+}
+
+/* 7. CONTAINERS (TILES) */
+fieldset {
+    border: 2px solid var(--metro-border);
+    padding: 2.5rem;
+    margin: 2.5rem 0;
+    background-color: var(--metro-tile-bg);
+    position: relative;
+    border-radius: 0;
+}
+
+legend {
+    background: var(--metro-fg);
+    color: var(--metro-bg);
+    padding: 5px 15px;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+}
+
+blockquote {
+    border: none;
+    background-color: var(--metro-accent);
+    color: #ffffff;
+    margin: 3rem 0;
+    padding: 2.5rem;
+    font-size: 2rem;
+    font-weight: 300;
+    line-height: 1.2;
+    border-radius: 0;
+}
+
+/* 8. TABLES */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 2rem 0;
+}
+
+th {
+    background-color: var(--metro-fg);
+    color: var(--metro-bg);
+    text-align: left;
+    padding: 15px;
+    text-transform: uppercase;
+    font-weight: 700;
+    font-size: 0.85rem;
+}
+
+td {
+    padding: 15px;
+    border-bottom: 1px solid var(--metro-secondary);
+}
+
+tr:hover td {
+    background-color: var(--metro-accent);
+    color: #ffffff;
+    cursor: default;
+}
+
+/* 9. PROGRESS */
+progress {
+    appearance: none;
+    width: 100%;
+    height: 10px;
+    border: none;
+    background: var(--metro-tile-bg);
+    margin: 1.5rem 0;
+    border-radius: 0;
+}
+
+progress::-webkit-progress-bar {
+    background: var(--metro-tile-bg);
+    border-radius: 0;
+}
+progress::-webkit-progress-value {
+    background: var(--metro-accent);
+    border-radius: 0;
+}
+
+/* 10. SELECTION & SCROLLBAR */
+::selection {
+    background-color: var(--metro-selection);
+    color: #ffffff;
+}
+
+::-webkit-scrollbar {
+    width: 12px;
+    height: 12px;
+}
+::-webkit-scrollbar-track {
+    background: var(--metro-bg);
+}
+::-webkit-scrollbar-thumb {
+    background: var(--metro-secondary);
+    border: 3px solid var(--metro-bg);
+}
+::-webkit-scrollbar-thumb:hover {
+    background: var(--metro-fg);
+}
